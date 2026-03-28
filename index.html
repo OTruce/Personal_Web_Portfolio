@@ -14,9 +14,9 @@
     <header class="header">
 
         <nav class="navbar">
-            <a href="#">About</a>
-            <a href="#">Projects</a>
-            <a href="#">Experience</a>
+            <a href="#aboutme">About Me</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
         </nav>
 
         <h1>
@@ -28,25 +28,36 @@
         </p>
 
         <div class="details-box">
-            <p class="details">
+            <!-- <p class="details">
                 The Person Behind the Work 
-            </p>
-            <a class="details" href="https://www.linkedin.com/in/stephen-njenga/" target="_blank">
+            </p> -->
+            <!-- <a class="details" href="https://www.linkedin.com/in/stephen-njenga/" target="_blank">
                 LinkedIn 
+            </a> -->
+            <a class="details" href="https://www.linkedin.com/in/stephen-njenga/" target="_blank">
+                <img src="Images/linkedin.png" alt="linkedin" width="100px">
             </a>
-            <a class="details" href="https://github.com/OTruce" target="_blank">
+            <!-- <a class="details" href="https://github.com/OTruce" target="_blank">
                 GitHub 
+            </a> -->
+            <a class="details" href="https://github.com/OTruce" target="_blank">
+                <img src="Images/github.png" alt="github" width="100px">
             </a>
-            <a class="details" href="njengasteven23@gmail.com" target="_blank">
+            <!-- <a class="details" href="njengasteven23@gmail.com" target="_blank">
                 Email 
+            </a> -->
+
+            <a class="details" href="njengasteven23@gmail.com" target="_blank">
+                <img src="Images/gmail.png" alt="gmail" width="100px">
             </a>
         </div>
     
     </header>
 
-    <section class="content-box">
-        <h2 id="abt" class="headings">
-            About
+    <main class="maincontent">
+        <section id="aboutme" class="content-box">
+        <h2 class="headings">
+            About Me
         </h2>
 
         <p class="text-norm">
@@ -75,24 +86,35 @@
         </p>
     </section>
 
-    <section class="content-box">
-        <h3 class="headings">
+    <h3 id="projects" class="headings">
             Projects
         </h3>
-
+    
+    <section class="project-box">
         <ol>
-            <li> <h4 class="sub-headings"> PawPet </h4> 
-                <p class="text-norm">
+            <div class="project-card">
+                <li> <h4 class="sub-headings"> PawPet </h4> 
+                    <p class="project-text">
                     With a passion for enhancing the bond between pets and their owners, I designed PawPet as the go-to solution for a stress-free and joyous pet parenting experience. 
                     Smart Pet Management: PawPet streamlines the process by empowering pet owners to effortlessly store and manage crucial pet data, including medications and vaccination schedules. This feature ensures your pets receive the utmost care with just a few taps on your smartphone. 
                     Find Your Trusted Vet: PawPet simplifies the search for registered veterinarians in your vicinity, making it convenient for you to connect with skilled professionals who share your passion for pet well-being.  
                     Powered by Java in Android Studio, PawPet utilizes the robust capabilities of Firebase services. The application seamlessly integrates real-time database functionality, authentication processes and
                     cloud messaging to provide a technologically advanced platform that ensures the smooth operation of its groundbreaking features. 
-                </p>
-            </li>
-            <li> 
-                <h5 class="sub-headings"> Online POS </h5> 
-                <p class="text-norm">
+                    </p>
+                    <div class="pawpet-imgs">
+                        <img class="project-images" src="Images/dash.jpeg">
+                        <img class="project-images" src="Images/profile.jpeg">
+                        <img class="project-images" src="Images/medsrecord.jpeg">
+                        <img class="project-images" src="Images/newpet.jpeg">
+                        <img class="project-images" src="Images/vetsearch.jpeg">
+                    </div>
+                </li>
+            </div>
+            
+            <div class="project-card">
+                <li> 
+                    <h5 class="sub-headings"> Online POS </h5> 
+                    <p class="project-text">
                     Formulated an Android application for the company that made it possible for the 
                     system to operate and function effectively on Android ETR devices and Android phones.
                     The application opens a link to the system and has a number of additional functions that 
@@ -100,22 +122,27 @@
                     it would run on. Additionally, the application made it possible for the software’s end users 
                     to access it through their phones and make sales wherever and whenever.  Moreover, in setups 
                     such as restaurants and clubs it had a great contribution to speeding up operations and ensuring customers got their meals on time.
-                </p>
-            </li>
-            <li> 
-                <h6 class="sub-headings"> Payment Transaction Logger(Android) </h6>
-                <p class="text-norm">
+                    </p>
+                </li>
+            </div>
+            
+            <div class="project-card">
+                <li> 
+                    <h6 class="sub-headings"> Payment Transaction Logger(Android) </h6>
+                    <p class="project-text">
                     An in-house Android application designed to automate the logging of payment 
                     transactions such as Equity Bank, I AND M Bank or Mpesa. The app listens for 
                     payment SMS, parses the data, and syncs it to a central server, eliminating manual 
                     data entry on the client side’s system, hence improving security and accountability.
-                </p>
-             </li>
+                    </p>
+                </li>
+            </div>
+            
         </ol>
         
     </section>
 
-    <section class="content-box">
+    <section id="experience" class="content-box">
         <h7 class="headings">
             Experience
         </h7>
@@ -130,7 +157,7 @@
                 <h9>
                     Key Responsibilities:
                 </h9>
-                <ul>
+                <ul class="text-norm">
                     <li>Installed hardware and software to over 20 clients to ensure smooth operational processes.</li>
                     <li>Trained end users on the efficient use of Kingsoft technologies.</li>
                     <li>Provided technical support and troubleshooting for clients using Kingsoft solutions.</li>
@@ -145,5 +172,9 @@
         </ul>
         
     </section>
+
+    </main>
+
+    
 </body>
 </html>
